@@ -9,10 +9,10 @@ still standing in its light, chewing.
 
 import os
 
-TEXT = (
-    "3:04am update: the 'saved for tomorrow' chicken is gone. "
-    "culprit identified: you, still standing in my light, chewing."
-)
+TIMESTAMP = "3:04am update: "
+INCIDENT = "the 'saved for tomorrow' chicken is gone. "
+VERDICT = "culprit identified: you, still standing in my light, chewing."
+TEXT = TIMESTAMP + INCIDENT + VERDICT
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
